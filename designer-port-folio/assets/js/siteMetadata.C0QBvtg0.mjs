@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`A little book of brand, editorial and screen work. Designer portfolio template.`,robots:`max-image-preview:large`,title:`Ava Moreno — Design Works`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
