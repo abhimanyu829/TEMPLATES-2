@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Made with Framer`,robots:`max-image-preview:large`,socialImage:`https://framerusercontent.com/assets/ocCzHENC3w0XVI7vB79bCaAzPA.png`,title:`My Framer Site`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
