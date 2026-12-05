@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";import{o as t,s as n}from"./react.Dxe_2v0O.mjs";function r(e){return n=>/*#__PURE__*/ t(e,{...n,style:{...n.style,height:`100svh`}})}function i(){return(i=e((()=>{n()})))()}export{r as n,i as t};
