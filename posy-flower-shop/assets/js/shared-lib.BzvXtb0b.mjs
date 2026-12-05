@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.CsN_8e7u.mjs";function t(e,t){return{description:`Hand-tied bouquets, plants and gifts from a little flower shop in the Jordaan. Same-day delivery across Amsterdam when you order by 14:00.`,robots:`max-image-preview:large`,title:`Posy — Flower shop, Amsterdam`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};

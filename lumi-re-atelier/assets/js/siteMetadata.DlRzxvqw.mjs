@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Lumière is an architecture and interior design studio creating calm, enduring spaces for living, working and gathering.`,robots:`max-image-preview:large`,title:`Lumière — Architecture & Interior Design Studio`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
